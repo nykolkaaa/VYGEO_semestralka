@@ -20,7 +20,7 @@ const CONFIG = {
   map: {
     center: [49.5417, 16.9309],
     zoom: 18,
-    minZoom: 16,            // záloha; za běhu se přepočítá podle zájmového území
+    minZoom: 17,            // záloha; za běhu se přepočítá podle zájmového území
     maxZoom: 21,
     maskLayerId: 'orez_maska',  // vrstva s hranicí zájmového území (omezuje pohyb a oddálení)
     maxBoundsPadding: 10.0       // o kolik (násobek rozměru území) smí uživatel odjet za jeho hranici;
@@ -61,7 +61,7 @@ const CONFIG = {
     title: 'Ortofoto',
     url: 'data/tiles/{z}/{x}/{y}.webp',
     options: {
-      minZoom: 16,
+      minZoom: 17,
       maxZoom: 21,
       maxNativeZoom: 21,
       // hranice z metadat mbtiles: [[jih, západ], [sever, východ]]
