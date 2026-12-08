@@ -65,7 +65,8 @@ const CONFIG = {
       maxZoom: 21,
       maxNativeZoom: 21,
       // hranice z metadat mbtiles: [[jih, západ], [sever, východ]]
-      bounds: [[49.54052, 16.92899], [49.54298, 16.93266]]
+      bounds: [[49.54129, 16.93026], [49.54229, 16.93126]]
+      //49.5417892N, 16.9307550E //54179 & 93076
     }
   },
 
