@@ -23,7 +23,7 @@ const CONFIG = {
     minZoom: 17,            // záloha; za běhu se přepočítá podle zájmového území
     maxZoom: 21,
     maskLayerId: 'orez_maska',  // vrstva s hranicí zájmového území (omezuje pohyb a oddálení)
-    maxBoundsPadding: 10.0       // o kolik (násobek rozměru území) smí uživatel odjet za jeho hranici;
+    maxBoundsPadding: 5       // o kolik (násobek rozměru území) smí uživatel odjet za jeho hranici;
                                 // 3.0 = zhruba 3 úrovně oddálení navíc a volný posun do stran
   },
 
@@ -65,8 +65,7 @@ const CONFIG = {
       maxZoom: 21,
       maxNativeZoom: 21,
       // hranice z metadat mbtiles: [[jih, západ], [sever, východ]]
-      bounds: [[49.54129, 16.93026], [49.54229, 16.93126]]
-      //49.5417892N, 16.9307550E //54179 & 93076
+      bounds: [[49.54052, 16.92899], [49.54298, 16.93266]]
     }
   },
 
