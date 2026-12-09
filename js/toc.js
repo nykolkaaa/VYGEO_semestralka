@@ -57,7 +57,7 @@ const TOC = (() => {
 
     // --- Tematické vrstvy (horní vrstva nahoře) ---
     const thematic = createGroup('Tematické vrstvy');
-    layers.slice().reverse().forEach(({ cfg, layer, count }) => {
+    layers.slice().reverse().filter(({ cfg }) => cfg.legend !== false).forEach(({ cfg, layer, count }) => {
       thematic.list.append(createItem({
         type: 'checkbox',
         title: cfg.title,

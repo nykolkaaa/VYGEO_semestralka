@@ -15,13 +15,16 @@ const Layers = (() => {
     map.createPane(pane).style.zIndex = BASE_Z_INDEX + order;
 
     const symbol = layerCfg.symbol;
+    // popup: false = vrstva je jen podklad: nereaguje na myš, nemá popup ani popisek
+    const interactive = layerCfg.popup !== false;
 
     const layer = L.geoJSON(data, {
       pane,
-      style: () => Object.assign({ pane }, Symbols.pathStyle(symbol)),
+      style: () => Object.assign({ pane, interactive }, Symbols.pathStyle(symbol)),
       pointToLayer: (feature, latlng) =>
         L.marker(latlng, { icon: Symbols.pointIcon(symbol, feature), pane, keyboard: true }),
       onEachFeature: (feature, lyr) => {
+        if (!interactive) return;
         const name = (feature.properties && feature.properties.nazev) || layerCfg.title;
         lyr.bindPopup(() => Popup.build(feature, layerCfg), {
           minWidth: 220,

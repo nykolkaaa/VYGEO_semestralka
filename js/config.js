@@ -11,7 +11,7 @@ const CONFIG = {
 
   // ---- Tiráž (licence a autorství) ----------------------------------------
   colophon: [
-    { label: 'Autor',        value: 'KGI / VYGEO – DECODE' },
+    { label: 'Autor',        value: 'N. Boháčová, S. Chromá, V. Machota, A. Till' },
     { label: 'Licence',      value: 'BSD 3-Clause License' },
     { label: 'Rok vydání',   value: '2026' }
   ],
@@ -77,6 +77,8 @@ const CONFIG = {
       id: 'orez_maska',
       title: 'Zájmové území',
       file: 'data/orez_maska.geojson',
+      legend: false,   // není v legendě
+      popup: false,    // bez popupu (vrstva je nereaguje na myš ani klepnutí)
       // Pouze obvod, výplň je průhledná.
       symbol: { type: 'polygon', outlineOnly: true, stroke: '#3b2d20', weight: 3 }
     },
@@ -84,7 +86,7 @@ const CONFIG = {
       id: 'hrbitov',
       title: 'Hřbitov',
       file: 'data/hrbitov.geojson',
-      symbol: { type: 'polygon', fill: '#2f9e44', fillOpacity: 0.3, stroke: '#2b7a3d' }
+      symbol: { type: 'polygon', fill: '#808080', fillOpacity: 0.4, stroke: '#4d4d4d' }
     },
     {
       id: 'hrobka',
