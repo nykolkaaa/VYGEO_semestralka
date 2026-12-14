@@ -734,8 +734,8 @@ body.lightbox-open { overflow: hidden; }
   }
 
   .colophon--sheet .colophon__item strong { color: var(--ink); }
-
-   colophon--sheet .colophon__repo {
+   
+  .colophon--sheet .colophon__repo {
     align-self: flex-end;
     margin: 6px 0 0;
     padding: 8px;
