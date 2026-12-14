@@ -16,6 +16,13 @@ const CONFIG = {
     { label: 'Rok vydání',   value: '2026' }
   ],
 
+  // ---- Odkaz na repozitář (ikonka v tiráži) -------------------------------
+  repo: {
+    url: 'https://github.com/nykolkaaa/VYGEO_semestralka',
+    icon: 'data/ikony/GitHub_Invertocat_White.svg',
+    label: 'Repozitář projektu na GitHubu'
+  },
+
   // ---- Mapa --------------------------------------------------------------
   map: {
     center: [49.5417, 16.9309],
