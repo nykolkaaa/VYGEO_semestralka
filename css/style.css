@@ -554,6 +554,21 @@ body.lightbox-open { overflow: hidden; }
   color: var(--paper-light);
 }
 
+.colophon__repo {
+  display: inline-flex;
+  align-self: center;
+  margin-left: auto;   /* odsune logo úplně doprava */
+}
+
+.colophon__repo img {
+  display: block;
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+}
+
+.colophon__repo:hover { opacity: 0.75; }
+
 /* ==========================================================================
    Prvky pouze pro telefon (na větších displejích skryté)
    ========================================================================== */
@@ -719,6 +734,14 @@ body.lightbox-open { overflow: hidden; }
   }
 
   .colophon--sheet .colophon__item strong { color: var(--ink); }
+
+   colophon--sheet .colophon__repo {
+    align-self: flex-end;
+    margin: 6px 0 0;
+    padding: 8px;
+    background: var(--walnut);
+    border-radius: 50%;
+  }
 
   /* --- Popup ------------------------------------------------------------- */
   .leaflet-popup-content { width: min(300px, calc(100vw - 80px)) !important; }
