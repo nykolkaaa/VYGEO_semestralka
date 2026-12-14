@@ -39,26 +39,6 @@ const CONFIG = {
     {
       id: 'osm',
       title: 'OpenStreetMap',
-      url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
-      options: {
-        maxNativeZoom: 19,
-        maxZoom: 21,
-        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">přispěvatelé OpenStreetMap</a>'
-      }
-    },
-    {
-      id: 'esri',
-      title: 'Satelitní snímky (Esri)',
-      url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
-      options: {
-        maxNativeZoom: 19,
-        maxZoom: 21,
-        attribution: 'Tiles &copy; Esri &mdash; Source: Esri, Maxar, Earthstar Geographics, GIS User Community'
-      }
-    },
-    {
-      id: 'osm_hot',
-      title: 'OpenStreetMap HOT',
       url: 'https://{s}.tile.openstreetmap.fr/hot/{z}/{x}/{y}.png',
       options: {
         maxNativeZoom: 19,
