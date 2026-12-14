@@ -8,7 +8,7 @@ https://vmachota.github.io/VYGEO_semestralka/
 ## Technologické řešení
 - **Technologie:** HTML, CSS, JavaScript a knihovna [Leaflet](https://leafletjs.com/)
 - **Data:** tematické vrstvy ve formátu GeoJSON, fotografie ve formátu WebP
-- **Podkladové mapy:** OpenStreetMap a satelitní snímky Esri
+- **Podkladové mapy:** OpenStreetMap a ortofoto ČÚZK
 - **Ortofoto:** vlastní dlaždice, připravené z formátu MBTiles skriptem v Pythonu
 - **Funkce:** zapínání vrstev, vyskakovací okna s fotografiemi a zobrazení přizpůsobené mobilům
 
@@ -39,7 +39,7 @@ https://vmachota.github.io/VYGEO_semestralka/
 | `panels.js` | boční panely a spodní panel na telefonu |
 
 ### Mapové vrstvy
-- **Podklady:** OpenStreetMap, satelitní snímky Esri
+- **Podklady:** OpenStreetMap, ortofoto ČÚZK
 - **Snímky:** vlastní ortofoto
 - **Tematické vrstvy:** zastavení křížové cesty, kříže, jeskyně, stezka, kostel, hrobka, hřbitov
 
