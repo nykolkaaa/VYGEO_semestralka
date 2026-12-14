@@ -18,7 +18,7 @@ const CONFIG = {
 
   // ---- Odkaz na repozitář (ikonka v tiráži) -------------------------------
   repo: {
-    url: 'https://github.com/nykolkaaa/VYGEO_semestralka',
+    url: 'https://github.com/vmachota/VYGEO_semestralka',
     icon: 'data/ikony/GitHub_Invertocat_White.svg',
     label: 'Repozitář projektu na GitHubu'
   },
