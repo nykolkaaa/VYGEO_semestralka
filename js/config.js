@@ -48,6 +48,16 @@ const CONFIG = {
         maxZoom: 21,
         attribution: 'Tiles &copy; Esri &mdash; Source: Esri, Maxar, Earthstar Geographics, GIS User Community'
       }
+    },
+    {
+      id: 'cuzk_orto',
+      title: 'Ortofoto ČÚZK',
+      url: 'https://ags.cuzk.gov.cz/arcgis1/rest/services/ORTOFOTO_WM/MapServer/tile/{z}/{y}/{x}',
+      options: {
+        maxNativeZoom: 20,
+        maxZoom: 21,
+        attribution: 'Ortofoto &copy; <a href="https://www.cuzk.gov.cz">ČÚZK</a>'
+      }
     }
   ],
   defaultBasemap: 'osm',
