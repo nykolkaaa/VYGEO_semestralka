@@ -106,7 +106,10 @@
     try {
       const layers = await Layers.loadAll(map);
 
-      layers.forEach(({ layer }) => layer.addTo(map));
+      // maska zájmového území slouží jen k omezení mapy, nevykresluje se
+      layers
+        .filter(({ cfg }) => cfg.id !== CONFIG.map.maskLayerId)
+        .forEach(({ layer }) => layer.addTo(map));
 
       TOC.build(document.getElementById('toc'), {
         map,
